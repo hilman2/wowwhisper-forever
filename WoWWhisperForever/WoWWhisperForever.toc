@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: WoWWhisper Forever
+## Notes: Whisper the selected dungeon group leader as a druid healer, tank or DPS.
+## Notes-deDE: Bitte die Leitung der ausgewählten Dungeon-Gruppe als Druide per Flüstern um eine Einladung.
+## Author: hilman2
+## Version: 0.1.0
+## IconTexture: Interface\Icons\Ability_Druid_TreeofLife
+
+Whisper.lua
